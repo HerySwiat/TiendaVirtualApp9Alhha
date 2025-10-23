@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "714804361127",
+    "project_id": "tienda-virtual-app9a-lhha",
+    "storage_bucket": "tienda-virtual-app9a-lhha.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:714804361127:android:aae2faa70c735ff7876882",
+        "android_client_info": {
+          "package_name": "com.heryswiat.tiendavirtualapp9a_lhha"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCcbRo_FkaxQSweLzx10tv5KYqGYsMisdI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

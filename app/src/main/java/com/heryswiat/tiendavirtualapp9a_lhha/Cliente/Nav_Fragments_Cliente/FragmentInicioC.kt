@@ -1,0 +1,21 @@
+package com.heryswiat.tiendavirtualapp9a_lhha.Cliente.Nav_Fragments_Cliente
+
+import android.os.Bundle
+import androidx.fragment.app.Fragment
+import android.view.LayoutInflater
+import android.view.View
+import android.view.ViewGroup
+import com.heryswiat.tiendavirtualapp9a_lhha.R
+
+
+class FragmentInicioC : Fragment() {
+
+    override fun onCreateView(
+        inflater: LayoutInflater, container: ViewGroup?,
+        savedInstanceState: Bundle?
+    ): View? {
+        // Inflate the layout for this fragment
+        return inflater.inflate(R.layout.fragment_inicio_c, container, false)
+    }
+
+}
